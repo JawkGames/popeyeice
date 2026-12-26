@@ -27,7 +27,7 @@ export function board(W) {
 }
 
 export const C = {
-  surum: '0.02',
+  surum: '0.03',
   lives: 3,
   maxLives: 9,
   lifeEvery: 30000, // her bu kadar puanda +1 can
