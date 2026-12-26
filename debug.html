@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b1a3d">
+<title>Popeye Ice</title>
+<meta name="claude:search" content="Popeye Ice is an arcade maze game on a frozen northern harbor. A cartoon sailor pushes ice blocks that slide across the ice and flatten the pirates and seagulls chasing him. Blocked blocks shatter, breaking enemies that are still frozen inside. Shake the harbor wall to stun enemies touching it, and line up the three spinach blocks for a big bonus.">
+<link rel="icon" href="./assets/icon.png">
+<link rel="preload" href="./assets/Lilita.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./css/game.css?v=0.02">
+</head>
+<body>
+<main id="screen">
+ <div id="board"></div>
+ <div id="loading">
+  <canvas id="cover"></canvas>
+  <canvas id="tint"></canvas>
+ </div>
+ <section id="match" hidden>
+  <div id="hudL">
+   <div><label data-word="score"></label><strong id="score">0</strong></div>
+   <div id="lives"><canvas id="head" width="92" height="92"></canvas><span id="livesN">3</span></div>
+  </div>
+  <div id="hudC">
+   <label><span data-word="stage"></span> <b id="stage">1</b></label>
+   <div id="meter"><canvas id="leftI" width="64" height="64"></canvas><span id="leftN">8</span></div>
+   <div id="clock"><span id="timeN">0</span></div>
+  </div>
+  <div id="dpad" aria-label="Move">
+   <svg viewBox="0 0 200 200">
+    <path class="u" d="M100 18L128 54H72Z"/><path class="d" d="M100 182L128 146H72Z"/>
+    <path class="l" d="M18 100L54 72V128Z"/><path class="r" d="M182 100L146 72V128Z"/>
+   </svg>
+  </div>
+  <button class="dig" id="push" aria-label="Push"><canvas id="pushI" width="160" height="160"></canvas></button>
+ </section>
+ <section id="home" hidden>
+  <div id="actions">
+   <div id="best"></div>
+   <button id="play" class="primary" data-word="play"></button>
+   <div class="row">
+    <button id="levels" data-word="levels"></button>
+    <button id="language"></button>
+   </div>
+  </div>
+ </section>
+ <div id="tools" hidden>
+  <button id="pause" aria-label="Pause">Ⅱ</button>
+  <button id="sound" aria-label="Sound"></button>
+  <button id="full" aria-label="Fullscreen"><svg viewBox="0 0 50 50"><path d="M6 19V7H18 M32 7H44V19 M44 31V43H32 M18 43H6V31" fill="none" stroke="currentColor" stroke-width="6"/></svg></button>
+ </div>
+ <div id="shade" hidden><article id="panel"></article></div>
+ <small id="version"></small>
+</main>
+<script>window.__E=[];function __s(m){window.__E.push(m);var d=document.getElementById("dbg");if(!d){d=document.createElement("pre");d.id="dbg";d.style.cssText="position:fixed;z-index:99999;left:0;top:0;right:0;background:#000;color:#f55;font:12px monospace;white-space:pre-wrap";document.body.appendChild(d)}d.textContent=window.__E.join("\n")}
+window.addEventListener("error",function(e){__s("ERR "+e.message+" @"+e.filename+":"+e.lineno+" "+(e.error&&e.error.stack||""))},true);
+window.addEventListener("unhandledrejection",function(e){__s("REJ "+(e.reason&&(e.reason.stack||e.reason)))});
+var ow=console.warn,oe=console.error;console.warn=function(){__s("W "+[].join.call(arguments," "));ow.apply(console,arguments)};console.error=function(){__s("E "+[].join.call(arguments," "));oe.apply(console,arguments)};
+setTimeout(function(){__s("T6 scene="+typeof window.__scene+" board="+document.getElementById("board").children.length+" home="+document.getElementById("home").hidden)},6000)</script>
+<script src="./lib/phaser.min.js"></script>
+<script type="module" src="./js/main.js?v=0.02"></script>
+</body></html>
