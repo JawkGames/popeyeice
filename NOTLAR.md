@@ -40,7 +40,11 @@ Düşman hızı Popeye'nin %52'si + bölüm başına %1.4 (en çok %92).
 Ana yayıncı hesabı (pub-7983529419004158).
 | Birim | Kimlik |
 |---|---|
-| Uygulama | (henüz yok) |
+| Uygulama | ca-app-pub-7983529419004158~5869648899 |
+| Geçiş | ca-app-pub-7983529419004158/7482113466 |
+| Ödüllü | ca-app-pub-7983529419004158/9934208952 |
+| Ödüllü geçiş | ca-app-pub-7983529419004158/6799587180 |
 
 ## Sürüm geçmişi
+- v0.02: AdMob gerçek kimlikleri (ana hesap).
 - v0.01: ilk sürüm. Oyun mantığı Node'da sahte Phaser ve botla denendi; tarayıcıda oynanarak denenmedi.
